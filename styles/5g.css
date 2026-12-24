@@ -1,0 +1,28 @@
+p {
+  font-family: Arial;
+  font-size: 18px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.title {
+  margin-bottom: 6px;
+}
+
+.author {
+  font-weight: bold;
+}
+
+.information {
+  color: rgb(100, 100, 100);
+}
+
+.tweet {
+  width: 550px;
+  margin-bottom: 20px;
+  line-height: 25px;
+}
+
+.handle {
+  color: rgb(25, 150, 250);
+}

@@ -1,0 +1,15 @@
+  .title {
+    font-family: Arial;
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 12px;
+    margin-bottom: 6px;
+  }
+
+  .sales {
+    margin-top: 0;
+    font-family: Arial;
+    color: red;
+    font-style: italic;
+    font-size: 18px;
+  }
