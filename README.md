@@ -11,3 +11,4 @@ Coursework and practice exercises from SuperSimpleDev's
 - Lesson 4: Chrome DevTools & CSS Box Model
 - Lesson 5: Text Styles
 - Lesson 6: The HTML Structure
+- Lesson 7: Images & Text Boxes
