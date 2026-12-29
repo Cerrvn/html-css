@@ -1,0 +1,46 @@
+p {
+  font-family: Arial;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+div {
+  display: inline-block;
+  width: 200px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+  margin-right: 15px;
+}
+
+.profile-picture {
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.name {
+  font-weight: bold;
+  margin-left: 8px;
+  margin-bottom: 4px;
+  font-size: 18px;
+}
+
+.mutuals {
+  color: rgb(125, 125, 125);
+  margin-left: 8px;
+  margin-bottom: 12px;
+}
+
+.add-button {
+  background-color: rgb(25, 125, 250);
+  color: white;
+  border-style: none;
+  font-size: 16px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 4px;
+  margin-left: 8px;
+  margin-bottom: 10px;
+}

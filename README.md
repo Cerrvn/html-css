@@ -13,3 +13,4 @@ Coursework and practice exercises from SuperSimpleDev's
 - Lesson 6: The HTML Structure
 - Lesson 7: Images & Text Boxes
 - Lesson 8: CSS Display Property
+- Lesson 9: The div Element
